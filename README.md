@@ -4,43 +4,43 @@ Este é o meu blog pessoal, construído com base no template "Portfolio Blog Sta
 
 Em breve estará em produção. 
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
-- **Next.js 14** (App Router)
-- **MDX e Markdown** para conteúdo
-- **Tailwind CSS v4** para estilização
-- **TypeScript** para tipagem
-- **Fonte Geist** para tipografia moderna
-- **Vercel Analytics e Speed Insights**
-- **Sugar High** para syntax highlighting
-- **Next MDX Remote** para renderização de MDX
+- Next.js 14 (App Router)
+- MDX e Markdown para conteúdo
+- Tailwind CSS v4 para estilização
+- TypeScript para tipagem
+- Fonte Geist para tipografia moderna
+- Vercel Analytics e Speed Insights
+- Sugar High para syntax highlighting
+- Next MDX Remote para renderização de MDX
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-- ✅ Suporte completo a MDX e Markdown
-- ✅ Otimizado para SEO (sitemap, robots, JSON-LD)
-- ✅ Feed RSS automático
-- ✅ Imagens OG dinâmicas
-- ✅ Syntax highlighting para código
-- ✅ Tema escuro/claro com toggle
-- ✅ Design responsivo
-- ✅ Performance otimizada
+- Suporte completo a MDX e Markdown
+- Otimizado para SEO (sitemap, robots, JSON-LD)
+- Feed RSS automático
+- Imagens OG dinâmicas
+- Syntax highlighting para código
+- Tema escuro/claro com toggle
+- Design responsivo
+- Performance otimizada
 
-## 📸 Demonstração
+## Demonstração
 
 ### Página Inicial
 ![Página inicial do blog](assets/images/blog-homepage.png)
 
-### Página do Artigo
-![Página de artigo completo](assets/images/blog-article-page.png)
-
 ### Modo Claro
-![Interface em modo claro](assets/images/blog-light-mode.png)
+![Página no modo claro](assets/images/blog-article-page.png)
 
-### Modo Escuro
-![Interface em modo escuro](assets/images/blog-dark-mode.png)
+### Página do blog
+![Interface do blog](assets/images/blog-light-mode.png)
 
-## 🚀 Como Executar
+### Página do artigo
+![Interface do artigo](assets/images/blog-dark-mode.png)
+
+## Como Executar
 
 ### Pré-requisitos
 - Node.js 18+
@@ -72,7 +72,7 @@ Este projeto é otimizado para deploy na Vercel:
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=<url-do-seu-repositorio>)
 
-## 📝 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 blog/
@@ -89,7 +89,7 @@ blog/
 └── package.json
 ```
 
-## 🎨 Personalização
+## Personalização
 
 O blog foi personalizado com:
 - Tema de cores personalizado
@@ -98,6 +98,6 @@ O blog foi personalizado com:
 - Layout responsivo
 - Componentes customizados para MDX
 
-## 📄 Licença
+## Licença
 
 Este projeto é baseado no template da Vercel e foi adaptado sob a licença MIT.
