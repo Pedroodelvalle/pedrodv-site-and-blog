@@ -17,16 +17,18 @@
   --sh-entity: #e25a1c;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --sh-class: #4c97f8;
-    --sh-identifier: white;
-    --sh-keyword: #f47067;
-    --sh-string: #0fa295;
-  }
-  html {
-    color-scheme: dark;
-  }
+/* Theme switching via .dark class */
+html {
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+.dark {
+  --sh-class: #4c97f8;
+  --sh-identifier: white;
+  --sh-keyword: #f47067;
+  --sh-string: #0fa295;
 }
 
 html {
@@ -65,17 +67,17 @@ html {
 }
 
 .prose code {
-  @apply px-1 py-0.5 rounded-lg;
+  @apply px-1 py-0.5 rounded-lg bg-neutral-100 dark:bg-neutral-800 text-black dark:text-neutral-100;
 }
 
 .prose pre code {
-  @apply p-0;
+  @apply p-0 text-neutral-900 dark:text-neutral-100;
   border: initial;
   line-height: 1.5;
 }
 
 .prose code span {
-  @apply font-medium;
+  @apply font-medium text-black dark:text-neutral-100;
 }
 
 .prose img {
@@ -84,41 +86,73 @@ html {
 }
 
 .prose p {
-  @apply my-4 text-neutral-800 dark:text-neutral-200;
+  @apply my-4 text-black dark:text-neutral-200;
 }
 
 .prose h1 {
-  @apply text-4xl font-medium tracking-tight mt-6 mb-2;
+  @apply text-4xl font-medium tracking-tight mt-6 mb-2 text-black dark:text-white;
 }
 
 .prose h2 {
-  @apply text-xl font-medium tracking-tight mt-6 mb-2;
+  @apply text-xl font-medium tracking-tight mt-6 mb-2 text-black dark:text-white;
 }
 
 .prose h3 {
-  @apply text-xl font-medium tracking-tight mt-6 mb-2;
+  @apply text-xl font-medium tracking-tight mt-6 mb-2 text-black dark:text-white;
 }
 
 .prose h4 {
-  @apply text-lg font-medium tracking-tight mt-6 mb-2;
+  @apply text-lg font-medium tracking-tight mt-6 mb-2 text-black dark:text-white;
 }
 
 .prose strong {
-  @apply font-medium;
+  @apply font-medium text-black dark:text-white;
 }
 
 .prose ul {
-  @apply list-disc pl-6;
+  @apply list-disc pl-6 text-black dark:text-neutral-200;
 }
 
 .prose ol {
-  @apply list-decimal pl-6;
+  @apply list-decimal pl-6 text-black dark:text-neutral-200;
 }
 
 .prose > :first-child {
   /* Override removing top margin, causing layout shift */
   margin-top: 1.25em !important;
   margin-bottom: 1.25em !important;
+}
+
+/* Específico para conteúdo de blog */
+.blog-content p,
+.blog-content h1,
+.blog-content h2,
+.blog-content h3,
+.blog-content h4,
+.blog-content strong,
+.blog-content ul,
+.blog-content ol {
+  color: black !important;
+}
+
+html.dark .blog-content p,
+html.dark .blog-content h1,
+html.dark .blog-content h2,
+html.dark .blog-content h3,
+html.dark .blog-content h4,
+html.dark .blog-content strong,
+html.dark .blog-content ul,
+html.dark .blog-content ol {
+  color: rgb(229 231 235) !important; /* neutral-200 */
+}
+
+/* Títulos dos posts na página inicial */
+.post-title {
+  color: black !important;
+}
+
+html.dark .post-title {
+  color: rgb(243 244 246) !important; /* neutral-100 */
 }
 
 pre::-webkit-scrollbar {

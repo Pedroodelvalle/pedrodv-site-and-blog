@@ -1,42 +1,103 @@
-# Portfolio Blog Starter
+# Blog de Pedro Del Valle
 
-This is a porfolio site template complete with a blog. Includes:
+Este é o meu blog pessoal, construído com base no template "Portfolio Blog Starter" da Vercel. O projeto foi feito para compartilhar coisas legais que eu gosto de escrever.
 
-- MDX and Markdown support
-- Optimized for SEO (sitemap, robots, JSON-LD schema)
-- RSS Feed
-- Dynamic OG images
-- Syntax highlighting
-- Tailwind v4
-- Vercel Speed Insights / Web Analytics
-- Geist font
+Em breve estará em produção. 
 
-## Demo
+## 🛠️ Tecnologias Utilizadas
 
-https://portfolio-blog-starter.vercel.app
+- **Next.js 14** (App Router)
+- **MDX e Markdown** para conteúdo
+- **Tailwind CSS v4** para estilização
+- **TypeScript** para tipagem
+- **Fonte Geist** para tipografia moderna
+- **Vercel Analytics e Speed Insights**
+- **Sugar High** para syntax highlighting
+- **Next MDX Remote** para renderização de MDX
 
-## How to Use
+## ✨ Funcionalidades
 
-You can choose from one of the following two methods to use this repository:
+- ✅ Suporte completo a MDX e Markdown
+- ✅ Otimizado para SEO (sitemap, robots, JSON-LD)
+- ✅ Feed RSS automático
+- ✅ Imagens OG dinâmicas
+- ✅ Syntax highlighting para código
+- ✅ Tema escuro/claro com toggle
+- ✅ Design responsivo
+- ✅ Performance otimizada
 
-### One-Click Deploy
+## 📸 Demonstração
 
-Deploy the example using [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=vercel-examples):
+### Página Inicial
+![Página inicial do blog](assets/images/blog-homepage.png)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/solutions/blog&project-name=blog&repository-name=blog)
+### Página do Artigo
+![Página de artigo completo](assets/images/blog-article-page.png)
 
-### Clone and Deploy
+### Modo Claro
+![Interface em modo claro](assets/images/blog-light-mode.png)
 
-Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [pnpm](https://pnpm.io/installation) to bootstrap the example:
+### Modo Escuro
+![Interface em modo escuro](assets/images/blog-dark-mode.png)
 
+## 🚀 Como Executar
+
+### Pré-requisitos
+- Node.js 18+
+- pnpm
+
+### Instalação e Execução
+
+1. Clone o repositório:
 ```bash
-pnpm create next-app --example https://github.com/vercel/examples/tree/main/solutions/blog blog
+git clone <url-do-repositorio>
+cd blog
 ```
 
-Then, run Next.js in development mode:
+2. Instale as dependências:
+```bash
+pnpm install
+```
 
+3. Execute em modo desenvolvimento:
 ```bash
 pnpm dev
 ```
 
-Deploy it to the cloud with [Vercel](https://vercel.com/templates) ([Documentation](https://nextjs.org/docs/app/building-your-application/deploying)).
+4. Abra [http://localhost:3000](http://localhost:3000) no navegador
+
+### Deploy
+
+Este projeto é otimizado para deploy na Vercel:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=<url-do-seu-repositorio>)
+
+## 📝 Estrutura do Projeto
+
+```
+blog/
+├── app/
+│   ├── blog/
+│   │   ├── [slug]/
+│   │   ├── posts/
+│   │   └── utils.ts
+│   ├── components/
+│   ├── global.css
+│   └── layout.tsx
+├── assets/
+│   └── images/
+└── package.json
+```
+
+## 🎨 Personalização
+
+O blog foi personalizado com:
+- Tema de cores personalizado
+- Toggle de modo escuro/claro
+- Tipografia otimizada
+- Layout responsivo
+- Componentes customizados para MDX
+
+## 📄 Licença
+
+Este projeto é baseado no template da Vercel e foi adaptado sob a licença MIT.
